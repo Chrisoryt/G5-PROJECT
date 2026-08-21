@@ -17,7 +17,7 @@
 </head>
 
 <body>
-
+ <!--Container div holding everything-->
     <div class="container">
 
         <!-- LEFT SIDE -->
@@ -36,11 +36,13 @@
                 <form>
 
                     <label>Email address</label>
-
+<p class="error" id="emailError">Please enter a valid email address.</p>
                     <input 
                         type="email" 
                         placeholder="Enter your email"
+                        id="email"
                     >
+
 
                     <div class="password-title">
 
@@ -49,11 +51,13 @@
                         <a href="#">forgot password</a>
 
                     </div>
-
+<p class="error" id="passwordError">Password must be at least 6 characters.</p>
                     <input 
                         type="password" 
                         placeholder="Enter your password"
+                        id="password"
                     >
+                          
                     <div class="remember">
 
                         <input type="checkbox">
@@ -125,5 +129,6 @@
 
     </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
